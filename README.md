@@ -216,6 +216,7 @@ npx cypress run          # roda os testes em modo headless, direto no terminal
 - [cypress-example-recipes](https://github.com/cypress-io/cypress-example-recipes) — Receitas oficiais mostrando como resolver problemas comuns: login, testes com Redux, Stripe, autenticação com Auth0 e mais.
 - [cypress-example-todomvc](https://github.com/cypress-io/cypress-example-todomvc) — Exemplo oficial de testes Cypress sobre o clássico app TodoMVC — bom primeiro projeto para praticar seletores e assertivas.
 - [cypress-example-conduit-app](https://github.com/cypress-io/cypress-example-conduit-app) — Aplicação de exemplo oficial (clone do Medium) com testes Cypress cobrindo fluxos de autenticação e CRUD.
+- [GoodDeal](https://delta-qa.com/playground/pt/) — loja fictícia gratuita, em português, para praticar Cypress de ponta a ponta; testes Cypress prontos em [gooddeal-practice-tests](https://github.com/delta-qa-com/gooddeal-practice-tests/tree/main/js/cypress).
 - [Awesome Cypress (tópico no GitHub)](https://github.com/topics/cypress) — Lista de centenas de repositórios públicos que usam Cypress — boa fonte de projetos reais para se inspirar.
 - [Contribua com o próprio Cypress](https://github.com/cypress-io/cypress/blob/develop/CONTRIBUTING.md) — Guia oficial de contribuição para quem quer enviar PRs para o Cypress em si — ótimo desafio para quem já manja a ferramenta e quer aprender lendo código real.
 
